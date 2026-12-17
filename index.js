@@ -21,11 +21,3 @@ alert("Welcome to SkyWings Airlines!");
 // a. Head
 // Add this inside the HTML head section:
 // <script src="index.js"></script>
-
-
-
-// Q7. Practice placement of script element.
-
-// a. Head
-// Add this inside the HTML head section:
-// <script src="index.js"></script>
